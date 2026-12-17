@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persisent"
+version = "1.2.0"
+description = "PersiSentNet: BiGRU-CNN sentiment classification for Persian/Dari text"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+authors = [{name = "Mohammad Hadi Mohammadi"}]
+keywords = ["persian", "dari", "sentiment-analysis", "nlp", "bigru", "cnn"]
+dependencies = ["numpy==1.26.4", "pandas==2.2.3", "scikit-learn==1.5.2", "sentencepiece==0.2.1"]
+
+[project.scripts]
+persisent = "persisent.cli:main"
+
+[tool.setuptools]
+packages = ["persisent"]

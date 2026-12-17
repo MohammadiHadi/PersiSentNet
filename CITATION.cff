@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "PersiSentNet"
+type: software
+authors:
+  - given-names: Mohammad Hadi
+    family-names: Mohammadi
+preferred-citation:
+  type: conference-paper
+  title: "Enhancing Sentiment Knowledge in Persian/Dari Language through Bidirectional GRU-CNN Model"
+  authors:
+    - given-names: Marjan
+      family-names: Kamyab
+    - given-names: Guohua
+      family-names: Liu
+    - given-names: Mohammad Hadi
+      family-names: Mohammadi
+    - given-names: Jawad
+      family-names: Tawhidi
+  collection-title: "Proceedings of the 2023 International Conference on Electronics, Computers and Communication Technology (CECCT 2023)"
+  publisher:
+    name: ACM
+  year: 2023
+  start: 119
+  end: 125
+  doi: 10.1145/3637494.3637515
